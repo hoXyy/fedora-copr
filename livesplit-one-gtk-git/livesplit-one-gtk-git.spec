@@ -1,9 +1,9 @@
-%global commit      225dcd7acb83a0cfcbfff09584160c1a09ec58ee
-%global shortcommit 225dcd7
-%global commitdate  20260807
+%global commit      b407b8dbe4ea8707b2d4f4fd45da46f734e851c1
+%global shortcommit b407b8d
+%global commitdate  20261023
 
 Name:           livesplit-one-gtk-git
-Version:        0.7.2~git20260807.225dcd7
+Version:        0.7.2~git20261023.b407b8d
 Release:        1%{?dist}
 Summary:        GTK desktop version of LiveSplit One built from git
 
@@ -76,5 +76,10 @@ desktop-file-validate \
 
 
 %changelog
+* Fri Oct 23 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261023.b407b8d-1
+- Update upstream snapshot from 225dcd7 to b407b8d
+- b407b8d feat: bump livesplit-core and update stuff to use new upstream
+  features (#15)
+
 * Sun Oct 04 2026 Fedora COPR Maintainer <noreply@example.com> - 0.7.2~git20260807.225dcd7-1
 - Package upstream main-branch snapshot 225dcd7
