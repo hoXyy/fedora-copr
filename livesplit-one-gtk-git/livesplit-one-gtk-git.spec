@@ -1,9 +1,9 @@
-%global commit      c1f7a78c1e1d2c5d25c41b35cf43c37edd947c98
-%global shortcommit c1f7a78
-%global commitdate  20261023
+%global commit      efe04eb8f167cd086d15205e0dd52e4cc0a00588
+%global shortcommit efe04eb
+%global commitdate  20261106
 
 Name:           livesplit-one-gtk-git
-Version:        0.7.2~git20261023.c1f7a78
+Version:        0.7.2~git20261106.efe04eb
 Release:        1%{?dist}
 Summary:        GTK desktop version of LiveSplit One built from git
 
@@ -76,6 +76,11 @@ desktop-file-validate \
 
 
 %changelog
+* Sat Nov 07 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261106.efe04eb-1
+- Update upstream snapshot from c1f7a78 to efe04eb
+- 8a1e148 feat: appimage (#17)
+- efe04eb chore: bump deps (#18)
+
 * Sat Oct 24 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261023.c1f7a78-1
 - Update upstream snapshot from b407b8d to c1f7a78
 - c1f7a78 fix: bugfixes for random stuff (#16)
