@@ -1,9 +1,9 @@
-%global commit      efe04eb8f167cd086d15205e0dd52e4cc0a00588
-%global shortcommit efe04eb
-%global commitdate  20261106
+%global commit      421e41349b48471f628f64439b95322ffdec0572
+%global shortcommit 421e413
+%global commitdate  20261127
 
 Name:           livesplit-one-gtk-git
-Version:        0.7.2~git20261106.efe04eb
+Version:        0.7.2~git20261127.421e413
 Release:        1%{?dist}
 Summary:        GTK desktop version of LiveSplit One built from git
 
@@ -76,6 +76,11 @@ desktop-file-validate \
 
 
 %changelog
+* Fri Nov 27 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261127.421e413-1
+- Update upstream snapshot from efe04eb to 421e413
+- 74cd834 feat: add nix install option (#19)
+- 421e413 chore: add ptrace note to Nix info (#20)
+
 * Sat Nov 07 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261106.efe04eb-1
 - Update upstream snapshot from c1f7a78 to efe04eb
 - 8a1e148 feat: appimage (#17)
