@@ -1,9 +1,9 @@
-%global commit      421e41349b48471f628f64439b95322ffdec0572
-%global shortcommit 421e413
-%global commitdate  20261127
+%global commit      29b737e1ab479ba9744ff494fe360fc9c94f6202
+%global shortcommit 29b737e
+%global commitdate  20261130
 
 Name:           livesplit-one-gtk-git
-Version:        0.7.2~git20261127.421e413
+Version:        0.7.2~git20261130.29b737e
 Release:        1%{?dist}
 Summary:        GTK desktop version of LiveSplit One built from git
 
@@ -76,6 +76,10 @@ desktop-file-validate \
 
 
 %changelog
+* Mon Nov 30 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261130.29b737e-1
+- Update upstream snapshot from 421e413 to 29b737e
+- 29b737e feat: use fenix for nix (#21)
+
 * Fri Nov 27 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261127.421e413-1
 - Update upstream snapshot from efe04eb to 421e413
 - 74cd834 feat: add nix install option (#19)
