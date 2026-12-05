@@ -1,9 +1,9 @@
-%global commit      29b737e1ab479ba9744ff494fe360fc9c94f6202
-%global shortcommit 29b737e
-%global commitdate  20261130
+%global commit      9a17236158d8d06faaa969abf8b57dc22ff0a2e2
+%global shortcommit 9a17236
+%global commitdate  20261205
 
 Name:           livesplit-one-gtk-git
-Version:        0.7.2~git20261130.29b737e
+Version:        0.7.2~git20261205.9a17236
 Release:        1%{?dist}
 Summary:        GTK desktop version of LiveSplit One built from git
 
@@ -76,6 +76,11 @@ desktop-file-validate \
 
 
 %changelog
+* Sat Dec 05 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261205.9a17236-1
+- Update upstream snapshot from 29b737e to 9a17236
+- eb654a8 feat: allow images in notes (#22)
+- 9a17236 feat: move autosplitter stuff to helper (#23)
+
 * Mon Nov 30 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261130.29b737e-1
 - Update upstream snapshot from 421e413 to 29b737e
 - 29b737e feat: use fenix for nix (#21)
