@@ -1,9 +1,9 @@
-%global commit      9a17236158d8d06faaa969abf8b57dc22ff0a2e2
-%global shortcommit 9a17236
-%global commitdate  20261205
+%global commit      f6de50186cf0130e8e13fb741347faf5fab6286d
+%global shortcommit f6de501
+%global commitdate  20261230
 
 Name:           livesplit-one-gtk-git
-Version:        0.7.2~git20261205.9a17236
+Version:        0.7.2~git20261230.f6de501
 Release:        1%{?dist}
 Summary:        GTK desktop version of LiveSplit One built from git
 
@@ -76,6 +76,10 @@ desktop-file-validate \
 
 
 %changelog
+* Wed Dec 30 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261230.f6de501-1
+- Update upstream snapshot from 9a17236 to f6de501
+- f6de501 feat: bump nixpkgs (#24)
+
 * Sat Dec 05 2026 GitHub Actions <41898282+github-actions[bot]@users.noreply.github.com> - 0.7.2~git20261205.9a17236-1
 - Update upstream snapshot from 29b737e to 9a17236
 - eb654a8 feat: allow images in notes (#22)
